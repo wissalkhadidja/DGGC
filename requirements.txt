@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+hdbscan
+umap-learn
+tqdm
+sentence-transformers
+datasets
+torchvision
